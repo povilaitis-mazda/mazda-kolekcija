@@ -2903,5 +2903,61 @@ window.collection = [
       "sourceUrl": "https://www.18scalediecast.com/mazda-5-mpv-diecast-model-118-scale-p-1051.html",
       "sourceName": "18scaleDiecast · Mazda 5 MPV"
     }
+  },
+  {
+    "id": "rx7-matchbox-spirit-r-black-01",
+    "name": "2002 Mazda RX-7 Spirit R · juoda",
+    "model": "RX-7",
+    "maker": "Matchbox",
+    "scale": "1:64",
+    "scaleApproximate": false,
+    "scaleNote": "Nominalus 1:64 mastelis nurodytas „Matchbox“ 2002 Mazda RX-7 Spirit R katalogo apraše.",
+    "scaleSource": {
+      "type": "catalog",
+      "sourceName": "1 Station Hub · Matchbox 2002 Mazda RX-7 Spirit R",
+      "url": "https://1stationhub.com.my/en-my/collections/matchbox/products/matchbox-dnk70-power-grab-2002-mazda-rx-7-spirit-r"
+    },
+    "series": "Matchbox · 01/34 · C0859",
+    "color": "Juoda",
+    "packaged": true,
+    "condition": "Originalioje „Matchbox“ lizdinėje pakuotėje",
+    "conditionTag": "Pakuotėje",
+    "description": "Juodas „Matchbox“ 2002 Mazda RX-7 Spirit R su raudonomis sėdynėmis, galiniu spoileriu ir chromo spalvos daugelio stipinų ratlankiais. Originalioje lizdinėje pakuotėje, kurios numeris 01/34, asortimento kodas C0859.",
+    "story": "Šis modeliukas vaizduoja trečiosios kartos RX-7 (FD) „Spirit R“ variantą. Pavadinimo 2002 metai nurodo vaizduojamą automobilį. Juodą šio leidimo variantą atskiria kortelės numeris 01/34.",
+    "photos": [
+      {
+        "url": "photos/2026-12-05/rx7-matchbox-spirit-r-black-01-main.jpg",
+        "label": "Mano kolekcijos nuotrauka"
+      }
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "rx7-matchbox-spirit-r-silver-45",
+    "name": "2002 Mazda RX-7 Spirit R · sidabrinė",
+    "model": "RX-7",
+    "maker": "Matchbox",
+    "scale": "1:64",
+    "scaleApproximate": false,
+    "scaleNote": "Nominalus 1:64 mastelis patvirtintas sidabrinio 45/125 varianto katalogo apraše.",
+    "scaleSource": {
+      "type": "catalog",
+      "sourceName": "Diecast Marvels · Matchbox 45/125",
+      "url": "https://diecastmarvels.com/products/matchbox-2002-mazda-rx-7-spirit-r-45-125-2026-mbx-showroom-series"
+    },
+    "series": "Matchbox · 45/125 · New for 2026 · C0859",
+    "color": "Sidabrinė",
+    "packaged": true,
+    "condition": "Originalioje „Matchbox“ lizdinėje pakuotėje",
+    "conditionTag": "Pakuotėje",
+    "description": "Sidabrinis metalizuotas „Matchbox“ 2002 Mazda RX-7 Spirit R su raudonomis sėdynėmis, galiniu spoileriu ir chromo spalvos ratlankiais. Originalioje lizdinėje pakuotėje, pažymėtoje 45/125, „New for 2026“ ženklu ir asortimento kodu C0859.",
+    "story": "„Spirit R“ yra RX-7 FD šeimos variantas. Ši miniatiūra vaizduoja 2002 metų automobilį, o ant pakuotės matomas „New for 2026“ ženklas žymi „Matchbox“ leidimą. Sidabrinį variantą atskiria kortelės numeris 45/125.",
+    "photos": [
+      {
+        "url": "photos/2026-12-05/rx7-matchbox-spirit-r-silver-45-main.jpg",
+        "label": "Mano kolekcijos nuotrauka"
+      }
+    ],
+    "added": "2026-12-05"
   }
 ];
